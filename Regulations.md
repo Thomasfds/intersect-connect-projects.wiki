@@ -4,7 +4,8 @@
 * The name of the game must be correct and must not contain prohibited elements (see),
 * The description of the game must not contain prohibited elements (see),
 * The images and videos offered must not contain prohibited elements (see),
-* The content of the game must respect the laws.
+* The content of the game must respect the laws,
+* The return format of the news API must respect [this schema](https://github.com/Thomasfds/intersect-connect-projects/wiki/News-api-endpoint)
 
 # Prohibited content
 
