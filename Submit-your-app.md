@@ -42,6 +42,13 @@ Go to this link to generate (not available) the necessary elements or copy/paste
   "executableLinux": null
 }
 ```
+The number of characters for the description of your game must be **between 390 and 429 maximum**.
+
+Videos must all **be from Youtube**.
+
+The size for the thumbnail image is **382x252**.
+
+The size for the cover image is **1920x1080**.
 
 **There is only one platform at the moment: Windows.**
 
