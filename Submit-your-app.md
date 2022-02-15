@@ -36,8 +36,8 @@ Go to this link to generate (not available) the necessary elements or copy/paste
   },
   "newsApi": null,
   "downloadLink": null,
-  "category": "choose",
-  "platforms": "choose",
+  "category": "Game",
+  "platforms": "Windows",
   "executableWindows": null,
   "executableLinux": null
 }
