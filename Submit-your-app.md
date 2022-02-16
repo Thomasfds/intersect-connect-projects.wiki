@@ -42,17 +42,25 @@ Go to this link to generate (not available) the necessary elements or copy/paste
   "executableLinux": null
 }
 ```
-The number of characters for the description of your game must be **between 390 and 429 maximum**.
 
-Videos must all **be from Youtube**.
+## Description limit
 
-The size for the thumbnail image is **382x252**.
+* The number of characters for the description of your game must be **between 390 and 429 maximum**.
 
-The size for the cover image is **1920x1080**.
+## Video limit
 
-**There is only one platform at the moment: Windows.**
+* Videos must all **be from Youtube**,
+* If you want display your video in first in slider, that need video in last place of sreenshots array in the json file.
 
-**There is only one category at the moment: Game.**
+## Recommendation for images
+* The size for the thumbnail image is **382x252**,
+* The size for the cover image is **1920x1080**,
+* Screenshot image need minimum 1920x1080 format for correct display,
+
+## Others
+
+* **There is only one platform at the moment: Windows.**
+* **There is only one category at the moment: Game.**
 
 # Step 3
 
